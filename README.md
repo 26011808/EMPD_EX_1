@@ -27,7 +27,7 @@
  4.Click the pause button to stimulate the mmechanism .
  
  5.Record the angular velocity,angular acceleration and linear acceleration values displayed in the simulation.
- <img width="1002" height="487" alt="Screenshot 2026-12-02 094441" src="https://github.com/user-attachments/assets/e3b7ae51-0089-4bad-9d04-7824cedd4b93" />
+ <img width="1002" height="487" alt="Screenshot 2026-12-02 094441" src="https://github.com/user-attachments/assets/e3b7ae51-0089-4bad-9d04-7824cedd4b93" />Z
 
 
 ## Output:
