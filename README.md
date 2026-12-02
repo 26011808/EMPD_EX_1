@@ -9,7 +9,9 @@
 ## PROCEDURE:
  1.Open the virtual Lab and select Acceleration Analysis of Grashof Four Bar mechanisms.
  2.Click the Stimulation button and enter the given lengths and input angles in the varible section.
+ 
  3.Click the play button to stimulate the mechanism  to observe the positions, velocity and acceleration diagram.
+ 
  4.Click the pause button to stimulate the mmechanism .
  5.Record the angular velocity,angular acceleration and linear acceleration values displayed in the simulation.
  <img width="1002" height="487" alt="Screenshot 2026-12-02 094441" src="https://github.com/user-attachments/assets/e3b7ae51-0089-4bad-9d04-7824cedd4b93" />
